@@ -1,5 +1,6 @@
 # Code testing
 pytest>7.0.0
+tardis_em
 
 # PEP-8
 flake8>5.0.0

@@ -46,11 +46,11 @@ For more examples and advanced usage please find more details in our `Documentat
 
 .. code-block::
 
-    conda create -n tardis python=3.11
+    conda create -n tardis python=3.14
     conda activate tardis
 
 1) Install TARDIS-analysis:
 
 .. code-block:: bash
 
-    pip install tardis-analysis
+    pip install tardis-em-analysis

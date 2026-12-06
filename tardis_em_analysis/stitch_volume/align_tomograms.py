@@ -27,10 +27,11 @@ from scipy.stats import entropy
 
 
 from tardis_em_analysis import version
+from tardis_em_analysis.amira import ImportDataFromAmira
 from tardis_em_analysis.stitch_volume.mt_aligner import compute_mt_transform
 from tardis_em_analysis.stitch_volume.utils import sort_tomogram_files
 from tardis_em.utils.export_data import to_am, to_mrc, NumpyToAmira
-from tardis_em.utils.load_data import load_image, ImportDataFromAmira
+from tardis_em.utils.load_data import load_image
 from tardis_em.utils.logo import print_progress_bar, TardisLogo
 from tardis_em.utils.normalization import MeanStdNormalize, RescaleNormalize
 

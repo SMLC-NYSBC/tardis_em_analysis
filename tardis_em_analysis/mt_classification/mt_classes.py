@@ -10,6 +10,7 @@
 
 import numpy as np
 from sklearn.neighbors import NearestNeighbors
+from tardis_em_analysis.amira import load_am_surf, ImportDataFromAmira
 from tardis_em_analysis.filament_utils import resample_filament, reorder_segments_id
 
 from tardis_em_analysis.mt_classification.utils import (
@@ -22,7 +23,6 @@ from tardis_em_analysis.mt_classification.utils import (
     pick_pole_to_surfaces,
     assign_filaments_to_poles,
 )
-from tardis_em.utils.load_data import load_am_surf, ImportDataFromAmira
 from tardis_em.utils.logo import TardisLogo
 
 

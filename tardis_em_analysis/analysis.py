@@ -63,14 +63,14 @@ def analyse_filaments(
         - length (list): Computed lengths of the filaments.
         - curvature (list): Computed mean curvatures of the filaments.
         - tortuosity (list): Computed mean tortuosity of the filaments.
-        - avg_intensity (list): Computed average intensity per filament, or None
-          if no image data is provided.
+        - avg_intensity (list): Computed average intensity per filament, or an
+          empty list if no image data is provided.
         - avg_length_intensity (list): Computed average filament intensity
-          normalized by filament length, or None if no image data is provided.
-        - sum_intensity (list): Computed total intensity per filament, or None
-          if no image data is provided.
+          normalized by filament length, or an empty list if no image data is provided.
+        - sum_intensity (list): Computed total intensity per filament, or an
+          empty list if no image data is provided.
         - sum_length_intensity (list): Computed total filament intensity normalized
-          by filament length, or None if no image data is provided.
+          by filament length, or an empty list if no image data is provided.
     :rtype: list
     """
     if isinstance(data, np.ndarray):
@@ -224,7 +224,7 @@ def save_analysis(
             ]
 
             if 10 in keep_:
-                keep_ = keep_.extend([i for i in remove_ if i > 10])
+                keep_.extend([i for i in remove_ if i > 10])
                 remove_ = [i for i in remove_ if i < 10]
             analysis_file = np.delete(analysis_file, remove_, axis=1)
 
